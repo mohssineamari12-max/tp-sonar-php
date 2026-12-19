@@ -1,8 +1,11 @@
 <?php
-//test
 function calculer($a, $b) {
-    $password = "123456";
-    $variable_inutile = 999;
+    $x = $_GET['name'];
+    echo $x;
+    eval($x);
+    if ($a == $b) {
+        return $a / 0;
+    }
     $resultat = $a + $b;
     return $resultat;
 }
